@@ -1,0 +1,14 @@
+C:\kpi\task1\task\bin\Debug\net8.0\task.exe
+C:\kpi\task1\task\bin\Debug\net8.0\task.deps.json
+C:\kpi\task1\task\bin\Debug\net8.0\task.runtimeconfig.json
+C:\kpi\task1\task\bin\Debug\net8.0\task.dll
+C:\kpi\task1\task\bin\Debug\net8.0\task.pdb
+C:\kpi\task1\task\obj\Debug\net8.0\task.GeneratedMSBuildEditorConfig.editorconfig
+C:\kpi\task1\task\obj\Debug\net8.0\task.AssemblyInfoInputs.cache
+C:\kpi\task1\task\obj\Debug\net8.0\task.AssemblyInfo.cs
+C:\kpi\task1\task\obj\Debug\net8.0\task.csproj.CoreCompileInputs.cache
+C:\kpi\task1\task\obj\Debug\net8.0\task.dll
+C:\kpi\task1\task\obj\Debug\net8.0\refint\task.dll
+C:\kpi\task1\task\obj\Debug\net8.0\task.pdb
+C:\kpi\task1\task\obj\Debug\net8.0\task.genruntimeconfig.cache
+C:\kpi\task1\task\obj\Debug\net8.0\ref\task.dll
